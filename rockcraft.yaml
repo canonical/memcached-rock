@@ -31,7 +31,8 @@ parts:
 
         stage-packages:
             - base-files_base 
-            - base-files_chisel
+            # TODO: Uncomment once https://github.com/canonical/chisel/issues/305 is fixed
+            # - base-files_chisel
             - base-files_release-info
             - libsasl2-modules_libs
             - memcached_bins
